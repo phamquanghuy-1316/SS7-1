@@ -1,0 +1,8 @@
+
+Separation of Concerns (Tách biệt mối quan tâm): Logic nghiệp vụ (xử lý thanh toán) bị trộn lẫn với logic kỹ thuật (đo thời gian). Điều này làm code khó bảo trì và khó mở rộng.
+
+DRY (Don’t Repeat Yourself): Đo thời gian bằng System.currentTimeMillis() được lặp lại ở nhiều phương thức → gây dư thừa, dễ sai sót.
+
+Cross-cutting Concerns: Logging hiệu năng là một "mối quan tâm xuyên suốt" (cross-cutting concern). Việc chèn thủ công vào từng hàm dẫn đến Code Tangling (rối code) và Code Scattering (logic bị rải rác khắp nơi).
+
+Open/Closed Principle (SOLID): Muốn thêm/xóa logging phải sửa trực tiếp từng hàm → vi phạm nguyên tắc "mở rộng nhưng không sửa đổi".
